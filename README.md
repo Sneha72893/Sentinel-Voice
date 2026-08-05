@@ -176,7 +176,3 @@ Audio upload / MediaRecorder blob
 - Not certified for legal / forensic use — educational and demo purposes only
 
 ---
-
-## License
-
-MIT — use freely for learning and prototyping.

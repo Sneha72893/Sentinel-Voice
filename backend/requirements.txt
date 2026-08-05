@@ -1,0 +1,14 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+numpy==2.2.1
+soundfile==0.13.1
+scipy==1.15.0
+pydantic==2.10.4
+aiofiles==24.1.0
+SpeechRecognition==3.14.1
+pydub==0.25.1
+Pillow==11.1.0
+matplotlib==3.10.0
+# Optional (richer pitch / MP3 decode). Skipped if Numba is blocked by OS policy.
+# librosa==0.10.2.post1
